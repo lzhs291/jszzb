@@ -1,0 +1,49 @@
+{
+  "type": "module",
+  "name": "jiangsu-exam-memory-system-051131-frontend-react",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@chakra-ui/react": "^2.8.0",
+    "@chakra-ui/icons": "^2.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@fortawesome/fontawesome-svg-core": "latest",
+    "@fortawesome/free-solid-svg-icons": "latest",
+    "@fortawesome/free-brands-svg-icons": "latest",
+    "@fortawesome/react-fontawesome": "latest",
+    "@fortawesome/fontawesome-free": "latest",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "react-redux": "^8.1.3",
+    "react-router-dom": "^6.22.3",
+    "socket.io-client": "^4.7.5",
+    "axios": "^1.6.2",
+    "uuid": "latest",
+    "react-icons": "latest",
+    "react-dropzone": "latest",
+    "chart.js": "latest",
+    "@babel/runtime": "^7.28.3",
+    "@emotion/react": "^11.0.0",
+    "@emotion/styled": "^11.0.0",
+    "@tarojs/cli": "latest",
+    "@tarojs/components": "^4.1.7",
+    "@tarojs/react": "^4.1.7",
+    "@tarojs/runtime": "4.1.7",
+    "@tarojs/taro": "^4.1.7",
+    "framer-motion": "^10.16.4",
+    "mammoth": "^1.6.0",
+    "pdf-lib": "^1.17.1",
+    "tailwindcss": "^3.4.18"
+  },
+  "devDependencies": {
+    "@babel/plugin-transform-react-jsx": "latest",
+    "@babel/preset-react": "latest",
+    "@vitejs/plugin-react": "latest",
+    "vite": "^5.4.0",
+    "zustand": "^5"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "jiangsu-exam-memory-system-051131-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "latest",
+    "jsonwebtoken": "latest",
+    "uuid": "latest",
+    "socket.io": "^4.7.2",
+    "axios": "^1.6.2",
+    "multer": "latest",
+    "winston": "latest",
+    "connect-history-api-fallback": "latest",
+    "mongoose": "latest",
+    "@mui/material": "^5.14.18",
+    "express-validator": "latest",
+    "bcrypt": "latest",
+    "dotenv": "latest",
+    "sqlite3": "latest",
+    "openai": "latest",
+    "helmet": "latest",
+    "cors": "2.8.5"
+  }
+}
